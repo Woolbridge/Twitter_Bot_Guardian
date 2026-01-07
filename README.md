@@ -1,4 +1,4 @@
-# 🤖 Twitter Bot Guardien
+# 🤖 Twitter Bot Guardaen
 
 Détection de comptes bots Twitter utilisant le Machine Learning.
 
